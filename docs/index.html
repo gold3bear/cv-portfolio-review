@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cv-portfolio-review | 设计师作品集 AI 评估</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 16px; color: #1a1a2e; }
+        h2 { font-size: 1.5rem; margin: 32px 0 16px; color: #1a1a2e; }
+        .tagline { font-size: 1.25rem; color: #666; margin-bottom: 24px; }
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            margin-right: 8px;
+        }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 24px 0; }
+        .feature {
+            padding: 20px;
+            background: #f8f9ff;
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+        }
+        .feature h3 { font-size: 1.1rem; margin-bottom: 8px; color: #1a1a2e; }
+        .feature p { font-size: 0.9rem; color: #666; }
+        .steps { counter-reset: step; }
+        .step {
+            position: relative;
+            padding-left: 50px;
+            margin: 20px 0;
+        }
+        .step::before {
+            counter-increment: step;
+            content: counter(step);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 36px;
+            height: 36px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        .step-content { padding: 16px; background: #f8f9ff; border-radius: 8px; }
+        .pricing { 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            gap: 40px; 
+            margin: 32px 0;
+            padding: 24px;
+            background: linear-gradient(135deg, #667eea20 0%, #764ba220 100%);
+            border-radius: 12px;
+        }
+        .price { font-size: 2.5rem; font-weight: bold; color: #667eea; }
+        .price-note { font-size: 0.9rem; color: #666; }
+        .cta {
+            display: block;
+            width: 100%;
+            padding: 16px 32px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 24px;
+            transition: transform 0.2s;
+        }
+        .cta:hover { transform: translateY(-2px); }
+        .footer { text-align: center; margin-top: 40px; color: #999; font-size: 0.875rem; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <span class="badge">AI 评估</span>
+            <span class="badge" style="background:#764ba2">Gemini 视觉模型</span>
+            <h1>cv-portfolio-review</h1>
+            <p class="tagline">用 AI 批量评估设计师作品集，招聘决策更精准</p>
+
+            <h2>🎯 解决什么问题</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>📄 简历会说谎</h3>
+                    <p>文字描述可以美化，但作品集页面不会。用视觉模型看真实设计水平。</p>
+                </div>
+                <div class="feature">
+                    <h3>⏱️ 人工审核耗时</h3>
+                    <p>逐页翻看作品集太慢。AI 并行评估，3 分钟完成 10 位候选人。</p>
+                </div>
+                <div class="feature">
+                    <h3>📊 评估标准不一</h3>
+                    <p>统一评分维度：视觉质量 + 交互深度 + 案例叙事，输出可追溯证据。</p>
+                </div>
+            </div>
+
+            <h2>🔄 工作流程</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-content">
+                        <strong>上传作品集 PDF</strong><br>
+                        渲染为 PNG 页面截图，每页一个任务
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-content">
+                        <strong>Gemini 视觉评估</strong><br>
+                        并行评估：视觉质量 + 交互深度
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-content">
+                        <strong>本地审计 + 报告</strong><br>
+                        聚合多页评分，生成候选人排名报告
+                    </div>
+                </div>
+            </div>
+
+            <h2>💰 定价</h2>
+            <div class="pricing">
+                <div>
+                    <div class="price">¥0.10</div>
+                    <div class="price-note">/ 任务（1 页作品集）</div>
+                </div>
+                <div style="font-size: 0.9rem; color: #666;">
+                    成本约 ¥0.08/任务<br>
+                    预估：10 位候选人 × 3 页 = ¥9
+                </div>
+            </div>
+
+            <h2>📦 配套 cv-hunter</h2>
+            <p>与 <code>cv-hunter</code>（简历文本评估）配套使用，形成 <strong>L1 简历 + L2 作品集</strong> 完整招聘评估体系：</p>
+            <ul style="margin: 16px 0 16px 24px;">
+                <li>L1 - cv-hunter：简历文本匹配（¥0.002/任务）</li>
+                <li>L2 - cv-portfolio-review：作品集视觉评估（¥0.10/任务）</li>
+            </ul>
+
+            <h2>📋 评估维度</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>🎨 视觉质量</h3>
+                    <p>版式、字体、留白、色彩、信息层级、组件一致性</p>
+                </div>
+                <div class="feature">
+                    <h3>🧩 交互深度</h3>
+                    <p>页面流程、B端/控制台适配、案例叙事、业务转化</p>
+                </div>
+                <div class="feature">
+                    <h3>📝 综合输出</h3>
+                    <p>评分(0-100) + 分层(strong/medium/weak) + 亮点 + 风险 + 面试建议</p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>Powered by Gemini 3.6 Flash (视觉模型)</p>
+                <p>cv-portfolio-review © 2026</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
