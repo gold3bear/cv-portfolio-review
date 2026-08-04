@@ -1,0 +1,52 @@
+{
+  "productName": "cv-portfolio-review",
+  "status": "draft",
+  "createdAt": "2026-08-04T21:28:00Z",
+  "updatedAt": "2026-08-04T21:28:00Z",
+  "businessBrief": "business-brief.md",
+  "template": {
+    "templateId": "9f8478fe-2951-46dc-970c-c55fca5ed603",
+    "versionId": "6608f2f3-f6f0-4377-ab49-a188af65f4d8",
+    "versionNumber": 2,
+    "model": "gemini-3.6-flash"
+  },
+  "pricing": {
+    "intent": "low_volume",
+    "estimatedCostPerTask": 0.08,
+    "suggestedPricePerTask": 0.10,
+    "currency": "CNY",
+    "listingId": "019fccfe-c54c-73dc-b3ae-716b6589ae5d",
+    "reviewStatus": "pending_review"
+  },
+  "packaging": {
+    "localSkillPath": "generated-skill/cv-portfolio-review",
+    "zipFile": "generated-skill/cv-portfolio-review.zip",
+    "githubRepo": null,
+    "releaseUrl": null,
+    "landingPageUrl": null
+  },
+  "testResults": [
+    {
+      "testDate": "2026-08-04",
+      "taskCount": 3,
+      "actualCost": 0.55,
+      "results": "范渊博 86分 strong, 乔晋晋 52分 weak, 刘渊博 62分 weak"
+    },
+    {
+      "testDate": "2026-08-04",
+      "taskCount": 3,
+      "actualCost": 0.26,
+      "results": "王潇玉(封面页) 67分 weak"
+    },
+    {
+      "testDate": "2026-08-04",
+      "taskCount": 3,
+      "actualCost": 0.41,
+      "results": "王潇玉(产品页) 84分 strong"
+    }
+  ],
+  "notes": [
+    "v2 更新：增加页面选择规则指导，确保选择产品设计页面而非封面页",
+    "配套 cv-hunter 使用：L1 简历文本 + L2 作品集视觉 = 完整招聘评估"
+  ]
+}

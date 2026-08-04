@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "rowIndex": 0,
+      "status": "completed",
+      "error": "",
+      "errorMessage": "",
+      "inputJson": "{\"candidate_id\":\"fanyuanbo\",\"page_id\":\"fanyuanbo-p1-s1\",\"page_screenshot\":\"ia_ae2cbbad-b8a5-4f63-afbf-8125b57f5823\",\"portfolio_context\":\"应聘岗位：UI设计师（AI B端产品）\\n候选人工龄：4年\\n页面目标：展示华为供应链 DXP 工作台/AI 协同生态首页的视觉设计。\"}",
+      "artifacts": [
+        {
+          "artifactId": "5f42def4-0635-4aa9-a7ba-07f10d720ca1",
+          "taskId": "",
+          "stepId": "stp_ux0001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F8c1a5076-dacd-4d4d-9bc4-8eceb6abb7c3%2F8c1a5076-dacd-4d4d-9bc4-8eceb6abb7c3-stp_ux0001-0%2F5f42def4-0635-4aa9-a7ba-07f10d720ca1.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=58CiL8Gfk03SYu3xiRe6%2FSofm08%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"fanyuanbo\",\"page_id\":\"fanyuanbo-p1-s1\",\"review_dimension\":\"ux_case_depth\",\"input_readable\":true,\"ux_score\":88,\"strengths\":[{\"aspect\":\"案例推演与叙事完整度\",\"visual_evidence\":\"长图清晰展示了从‘项目背景/挑战/UX Goal’到‘从洞察到迭代模型’、‘角色工作台’、‘小智AI侧边栏’及‘智能解析搜索’的全链路推演逻辑，并附带量化数据验证（如页面跳转次数下降53%）。\"},{\"aspect\":\"B端/控制台复杂场景适配度\",\"visual_evidence\":\"在‘DXP角色工作台’与‘高屏效设计’模块中，提供了分屏可视化、列表/图表模式切换、高信息密度排版及批量协作处理等典型的复杂B端控制台交互方案。\"},{\"aspect\":\"AI协同交互逻辑深度\",\"visual_evidence\":\"‘小智侧边栏’章节详细拆解了‘感知-建议-联动-执行’的AI协同闭环，图文对照列出了上下文识别、可执行卡片、卡片触发及操作回传的具体交互节点。\"}],\"issues\":[{\"severity\":\"P2\",\"category\":\"控制台极端异常与容错交互缺失\",\"visual_observation\":\"‘小智侧边栏’和‘AI协同搜索’模块展示了正向操作流（感知-\u003e建议-\u003e联动-\u003e执行），但未展示AI生成高风险判断、网络延迟或用户拒绝/修正AI建议时的容错机制与异常状态交互。\",\"interpretation\":\"复杂B端控制台场景对AI高风险操作（如批量审批/数据变更）的容错性要求极高，缺失异常流展示可能削弱评审对其严谨性的评估。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"小智侧边栏链路图仅包含正向交互逻辑分支（感知、建议、联动、执行），无异常提示或撤销/纠错分支。\",\"suggested_fix\":\"在AI协同链路中补充异常容错分支（如二次确认、人工干预撤销、AI置信度低时的降级提示）。\"},{\"severity\":\"P2\",\"category\":\"局部微交互与控件复用细节展示不足\",\"visual_observation\":\"‘高屏效设计’与‘语义化管理台站’模块展示了整页多图表与复杂表格，但缺少对具体原子组件（如多选筛选器、图表下钻控件、可折叠卡片状态）的放大解构或设计系统复用说明。\",\"interpretation\":\"控制台设计重在组件复用与原子化规范，缺少微观组件层面的拆解可能影响对其交互系统化落地的判定。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"02/03章节主要以高缩放比例展示完整界面截图，缺乏局部组件态（Hover/Focus/Disable/Active）的放大标注与复用规范抽离。\",\"suggested_fix\":\"提炼1-2个核心B端交互控件（如可变视角图表卡片、智能筛选器），进行状态拆解与复用规范说明。\"}],\"confidence\":0.92}"
+        },
+        {
+          "artifactId": "67c10480-b17f-4a2a-812d-80a7826e5ed7",
+          "taskId": "",
+          "stepId": "stp_vis001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F8c1a5076-dacd-4d4d-9bc4-8eceb6abb7c3%2F8c1a5076-dacd-4d4d-9bc4-8eceb6abb7c3-stp_vis001-0%2F67c10480-b17f-4a2a-812d-80a7826e5ed7.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=cP%2B3akvcNP4R7rywmGydhRvUxcY%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"fanyuanbo\",\"page_id\":\"fanyuanbo-p1-s1\",\"review_dimension\":\"visual_quality\",\"input_readable\":true,\"visual_score\":85,\"strengths\":[{\"aspect\":\"信息层级与版式结构\",\"visual_evidence\":\"长图整体采用了暗黑科技风基调，大字号标题（如“DXP角色工作台”、“42.7%↑”）配合高对比度卡片，信息主次分明，数据量化成果突出。\"},{\"aspect\":\"组件一致性与视觉表达\",\"visual_evidence\":\"贯穿全页面的科技蓝/紫色调、统一样式的设备样机（笔记本、手机）与结构化说明卡片，形成了统一的 B 端 AI 产品视觉质感。\"}],\"issues\":[{\"severity\":\"P2\",\"category\":\"色彩与整体风格一致性\",\"visual_observation\":\"页面上半部分及下半部分主体均为纯黑/暗色背景，但在「01 驱动模型：从洞察到迭代」区块突然切换为高亮度的浅蓝/白底图表，随后又切换回暗蓝色与黑色背景。\",\"interpretation\":\"中段浅色大块背景打破了长图整体暗黑科技风的视觉连贯性，在滚动浏览时带来较为剧烈的视觉跳跃感。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"「01 驱动模型：从洞察到迭代」全宽卡片采用了白色与浅蓝渐变背景，与上下相邻的纯黑/暗蓝背景形成强烈明暗对比。\",\"suggested_fix\":\"将该模型的背景调性统一为暗色系（如深蓝黑底搭配亮色线条），或增加更平缓的渐变过渡。\"},{\"severity\":\"P2\",\"category\":\"信息层级与可读性\",\"visual_observation\":\"在「02-1」、「02-2」及「04」模块中，界面截图旁的说明卡片内包含大量小字号文本与多层级说明。\",\"interpretation\":\"在长图常规视口下，文字密度较高且字号偏小，增加了读者的阅读成本。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"「02-1」中“个性化角色适配”、“嵌入AI主动提能功能”等卡片内的正文说明字号较小，排版较为紧凑。\",\"suggested_fix\":\"适当精简注解文字，提炼为精炼的标签或要点（Bullet points），并放大核心结论字号。\"}],\"confidence\":0.92}"
+        },
+        {
+          "artifactId": "7d8b7040-4046-4005-b89b-f43e77106221",
+          "taskId": "",
+          "stepId": "stp_sum001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F8c1a5076-dacd-4d4d-9bc4-8eceb6abb7c3%2F8c1a5076-dacd-4d4d-9bc4-8eceb6abb7c3-stp_sum001-0%2F7d8b7040-4046-4005-b89b-f43e77106221.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=OeI6V%2FxcRY%2B7WA7kOQaSFBQVwho%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"fanyuanbo\",\"page_id\":\"fanyuanbo-p1-s1\",\"overall_score\":87,\"tier\":\"strong\",\"visual_score\":85,\"ux_score\":88,\"visual_strengths\":[\"信息层级与版式结构：长图整体采用了暗黑科技风基调，大字号标题（如“DXP角色工作台”、“42.7%↑”）配合高对比度卡片，信息主次分明，数据量化成果突出。\",\"组件一致性与视觉表达：贯穿全页面的科技蓝/紫色调、统一样式的设备样机（笔记本、手机）与结构化说明卡片，形成了统一的 B 端 AI 产品视觉质感。\"],\"ux_strengths\":[\"案例推演与叙事完整度：长图清晰展示了从‘项目背景/挑战/UX Goal’到‘从洞察到迭代模型’、‘角色工作台’、‘小智AI侧边栏’及‘智能解析搜索’的全链路推演逻辑，并附带量化数据验证（如页面跳转次数下降53%）。\",\"B端/控制台复杂场景适配度：在‘DXP角色工作台’与‘高屏效设计’模块中，提供了分屏可视化、列表/图表模式切换、高信息密度排版及批量协作处理等典型的复杂B端控制台交互方案。\",\"AI协同交互逻辑深度：‘小智侧边栏’章节详细拆解了‘感知-建议-联动-执行’的AI协同闭环，图文对照列出了上下文识别、可执行卡片、卡片触发及操作回传的具体交互节点。\"],\"issues\":[{\"severity\":\"P2\",\"category\":\"色彩与整体风格一致性\",\"visual_observation\":\"页面上半部分及下半部分主体均为纯黑/暗色背景，但在「01 驱动模型：从洞察到迭代」区块突然切换为高亮度的浅蓝/白底图表，随后又切换回暗蓝色与黑色背景。\",\"suggested_fix\":\"将该模型的背景调性统一为暗色系（如深蓝黑底搭配亮色线条），或增加更平缓的渐变过渡。\"},{\"severity\":\"P2\",\"category\":\"信息层级与可读性\",\"visual_observation\":\"在「02-1」、「02-2」及「04」模块中，界面截图旁的说明卡片内包含大量小字号文本与多层级说明。\",\"suggested_fix\":\"适当精简注解文字，提炼为精炼的标签或要点（Bullet points），并放大核心结论字号。\"},{\"severity\":\"P2\",\"category\":\"控制台极端异常与容错交互缺失\",\"visual_observation\":\"‘小智侧边栏’和‘AI协同搜索’模块展示了正向操作流（感知-\u003e建议-\u003e联动-\u003e执行），但未展示AI生成高风险判断、网络延迟或用户拒绝/修正AI建议时的容错机制与异常状态交互。\",\"suggested_fix\":\"在AI协同链路中补充异常容错分支（如二次确认、人工干预撤销、AI置信度低时的降级提示）。\"},{\"severity\":\"P2\",\"category\":\"局部微交互与控件复用细节展示不足\",\"visual_observation\":\"‘高屏效设计’与‘语义化管理台站’模块展示了整页多图表与复杂表格，但缺少对具体原子组件（如多选筛选器、图表下钻控件、可折叠卡片状态）的放大解构或设计系统复用说明。\",\"suggested_fix\":\"提炼1-2个核心B端交互控件（如可变视角图表卡片、智能筛选器），进行状态拆解与复用规范说明。\"}],\"interview_questions\":[\"在‘小智侧边栏’展示的AI协同链路中，若遇到高风险判断或AI置信度较低等异常场景，你在交互设计上是如何建立容错与撤销机制的？\",\"作品集在「01 驱动模型」模块突然切为高明度浅色背景，打破了整体暗黑科技风的视觉连贯性，这样处理的考量是什么？后续打算如何优化浏览平滑度？\",\"对于‘高屏效设计’模块中的复杂B端表格与图表，你在控件库层面上是如何定义核心原子组件（如筛选器、下钻控件）的状态与复用规范的？\"],\"confidence\":0.92,\"advisory_only\":true}"
+        }
+      ]
+    },
+    {
+      "rowIndex": 1,
+      "status": "completed",
+      "error": "",
+      "errorMessage": "",
+      "inputJson": "{\"candidate_id\":\"fanyuanbo\",\"page_id\":\"fanyuanbo-p1-s2\",\"page_screenshot\":\"ia_1f316b74-c058-461b-a716-02c260a0758e\",\"portfolio_context\":\"应聘岗位：UI设计师（AI B端产品）\\n候选人工龄：4年\\n页面目标：展示华为云开发者官网体验升级的信息层级设计。\"}",
+      "artifacts": [
+        {
+          "artifactId": "2fbf2b0a-459a-4e03-8925-228f07850ffd",
+          "taskId": "",
+          "stepId": "stp_vis001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F66950e0d-1815-49cf-891e-7ce6780d7a62%2F66950e0d-1815-49cf-891e-7ce6780d7a62-stp_vis001-0%2F2fbf2b0a-459a-4e03-8925-228f07850ffd.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=9HrbBOVqVreI97lPSBsMMmlccss%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"fanyuanbo\",\"page_id\":\"fanyuanbo-p1-s2\",\"review_dimension\":\"visual_quality\",\"input_readable\":true,\"visual_score\":72,\"strengths\":[{\"aspect\":\"版式编排与模块化结构\",\"visual_evidence\":\"在 06-2 至 06-4 章节中，采用了清晰的左右交错版式（文本说明与界面 Mockup 左右交替），并配备了统一的页码编号（06-2、06-3 等）与右上方导航标注。\"},{\"aspect\":\"视觉表现力与 3D 渲染质感\",\"visual_evidence\":\"在“心钥”项目截图中，展现了高保真度的 3D 悬浮组件、毛玻璃材质与倾斜透视界面展示，视觉丰富度与光影质感较高。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"组件一致性与整体视觉风格统一度\",\"visual_observation\":\"长图上半部分（01 至 07 章节）采用深色暗黑背景（Black/Dark Grey）及沉稳的 B 端科技风格；而下半部分（“心钥”项目）突然切换至高饱合度的青绿色、粉紫色渐变背景与白底 C 端风格。\",\"interpretation\":\"页面缺少统一的作品集模板规范，不同项目之间的视觉基调、背景底色与边距系统割裂，导致长图整体视觉动线存在明显的断层感。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"从第 08 章节向“欢迎来到心钥社区”章节过渡时，底色由深色突变为亮青色与粉色渐变，且头部标尺与页眉样式发生改变。\",\"suggested_fix\":\"建议建立统一的作品集 Master 版式模板，规范全局统一的页边距、背景底色过渡方式以及页眉/页脚组件，保持整体视觉语系一致。\"},{\"severity\":\"P1\",\"category\":\"色彩对比度与文字可读性\",\"visual_observation\":\"在深色背景章节（如 06-2、06-3、07 模块）中，大量辅助说明文字采用小字号暗灰/暗蓝色彩，且内嵌的系统界面截图缩小后文字密度较高。\",\"interpretation\":\"深底暗字导致在正常预览比例下文本对比度不足，信息层级中的次要文字难以识别，增加了阅读疲劳感。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"章节 07 流程表格内部的暗紫灰底色上叠加白色/浅灰小字，以及 06-3 左右两侧的长段文本描述在暗色背景下对比度较低。\",\"suggested_fix\":\"适当提高深色模式下正文与辅助文字的色彩明度与对比度；对缩小展示的 UI 界面，建议局部放大核心交互区域而非整屏缩小。\"},{\"severity\":\"P2\",\"category\":\"信息层级与留白节奏\",\"visual_observation\":\"长图中部分数据指标（如“下降 54%”、“提升 31%”）虽然有箭头与大字号，但周围包裹了大量高密度的灰色细字说明，导致核心数据成果被周边文本挤压。\",\"interpretation\":\"信息呈现上重点与次要信息的对比不够拉开，留白不足使得页面视觉呼吸感欠佳。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"06-2 与 06-3 右侧的数据卡片区域，关键数据与下方的对比小字及说明文本间距过紧密。\",\"suggested_fix\":\"加大关键数据指标卡片周围的留白，简化或二次提炼辅助说明文本，让视觉焦点更快锁定在设计产出与数据效果上。\"}],\"confidence\":0.88}"
+        },
+        {
+          "artifactId": "457d584c-2951-48f8-a023-4fce0a906c58",
+          "taskId": "",
+          "stepId": "stp_ux0001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F66950e0d-1815-49cf-891e-7ce6780d7a62%2F66950e0d-1815-49cf-891e-7ce6780d7a62-stp_ux0001-0%2F457d584c-2951-48f8-a023-4fce0a906c58.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=BZQWMsz%2BiK0rvw2oPRwJI5a%2BDi4%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"fanyuanbo\",\"page_id\":\"fanyuanbo-p1-s2\",\"review_dimension\":\"ux_case_depth\",\"input_readable\":true,\"ux_score\":82,\"strengths\":[{\"aspect\":\"案例叙事与复盘沉淀\",\"visual_evidence\":\"第07板块“华为供应链DXP项目核心复盘”展示了包含阶段（探索+训练、设计+落地、复盘+迭代）、核心任务、项目实践与产出的完整矩阵图，并附带明确的量化业务指标（如“确定性提高1892%”、“决策误判↓52%”）。\"},{\"aspect\":\"B端/控制台场景适配与AI交互演进\",\"visual_evidence\":\"第01至06-3板块展现了B端多维表格与管理台嵌入AI助手“小智”的演进过程，包含侧边栏对话交互、快捷提问卡片、跨系统上下文记忆与任务步骤简化（从12步降至4步）的完整场景展示。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"案例结构与业务连贯性\",\"visual_observation\":\"长图上半部分聚焦于B端企业级供应链DXP、多维表格与AI控制台系统，而在第08板块之后直接出现“欢迎来到心钥社区”等C端社交类移动端APP页面，两者之间缺乏明确的章节分割线或跨项目背景转换说明。\",\"interpretation\":\"将复杂的B端AI控制台案例与C端移动社交项目无缝连排在同一作品集长图内，会分散评审对B端复杂业务交互深度的注意力，降低案例聚焦度。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"第08板块“AI驱动：数字资产语义化管理台”下方紧接出现“欢迎来到心钥社区 C端社交类APP”的移动端界面与3D渲染图。\",\"suggested_fix\":\"建议将B端企业级AI控制台项目与C端移动应用划分为独立的研究案例或展示章节，并在章节头部添加明确的项目背景、目标群体与设计挑战对比。\"},{\"severity\":\"P2\",\"category\":\"微观交互细节呈现\",\"visual_observation\":\"第06-3板块（对话框多轮对话）与06-4板块（快捷查询）中，UI截图中的对话提示词、生成的结构化数据表及二次确认卡片占画面比例较小，文本与控件微观状态细节不易辨识。\",\"interpretation\":\"在长图整体缩放视图下，缺乏关键交互节点的局部放大特写与状态变迁图解，难以对微观交互逻辑（如错漏纠正、上下文推演、二次确认机制）进行深入评估。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"第06-3与06-4板块的UI展示图内部文字与按钮状态缺乏特写放大框，对比度与字号较小。\",\"suggested_fix\":\"针对关键的AI交互节点（如输入联想、二次确认、结构化卡片推演），增加局部放大框或交互分支状态解构图。\"}]},\"confidence\":0.88}"
+        },
+        {
+          "artifactId": "dfd33db6-d819-4eb2-8f91-9ba52b195d7f",
+          "taskId": "",
+          "stepId": "stp_sum001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F66950e0d-1815-49cf-891e-7ce6780d7a62%2F66950e0d-1815-49cf-891e-7ce6780d7a62-stp_sum001-0%2Fdfd33db6-d819-4eb2-8f91-9ba52b195d7f.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=bs5A%2B2y1h8t6E9ydTo0uPiQJjl8%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"fanyuanbo\",\"page_id\":\"fanyuanbo-p1-s2\",\"overall_score\":77,\"tier\":\"weak\",\"visual_score\":72,\"ux_score\":82,\"visual_strengths\":[{\"aspect\":\"版式编排与模块化结构\",\"visual_evidence\":\"在 06-2 至 06-4 章节中，采用了清晰的左右交错版式（文本说明与界面 Mockup 左右交替），并配备了统一的页码编号（06-2、06-3 等）与右上方导航标注。\"},{\"aspect\":\"视觉表现力与 3D 渲染质感\",\"visual_evidence\":\"在“心钥”项目截图中，展现了高保真度的 3D 悬浮组件、毛玻璃材质与倾斜透视界面展示，视觉丰富度与光影质感较高。\"}],\"ux_strengths\":[{\"aspect\":\"案例叙事与复盘沉淀\",\"visual_evidence\":\"第07板块“华为供应链DXP项目核心复盘”展示了包含阶段（探索+训练、设计+落地、复盘+迭代）、核心任务、项目实践与产出的完整矩阵图，并附带明确的量化业务指标（如“确定性提高1892%”、“决策误判↓52%”）。\"},{\"aspect\":\"B端/控制台场景适配与AI交互演进\",\"visual_evidence\":\"第01至06-3板块展现了B端多维表格与管理台嵌入AI助手“小智”的演进过程，包含侧边栏对话交互、快捷提问卡片、跨系统上下文记忆与任务步骤简化（从12步降至4步）的完整场景展示。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"组件一致性与整体视觉风格统一度\",\"visual_observation\":\"长图上半部分（01 至 07 章节）采用深色暗黑背景（Black/Dark Grey）及沉稳的 B 端科技风格；而下半部分（“心钥”项目）突然切换至高饱合度的青绿色、粉紫色渐变背景与白底 C 端风格。\",\"suggested_fix\":\"建议建立统一的作品集 Master 版式模板，规范全局统一的页边距、背景底色过渡方式以及页眉/页脚组件，保持整体视觉语系一致。\"},{\"severity\":\"P1\",\"category\":\"色彩对比度与文字可读性\",\"visual_observation\":\"在深色背景章节（如 06-2、06-3、07 模块）中，大量辅助说明文字采用小字号暗灰/暗蓝色彩，且内嵌的系统界面截图缩小后文字密度较高。\",\"suggested_fix\":\"适当提高深色模式下正文与辅助文字的色彩明度与对比度；对缩小展示的 UI 界面，建议局部放大核心交互区域而非整屏缩小。\"},{\"severity\":\"P1\",\"category\":\"案例结构与业务连贯性\",\"visual_observation\":\"长图上半部分聚焦于B端企业级供应链DXP、多维表格与AI控制台系统，而在第08板块之后直接出现“欢迎来到心钥社区”等C端社交类移动端APP页面，两者之间缺乏明确的章节分割线或跨项目背景转换说明。\",\"suggested_fix\":\"建议将B端企业级AI控制台项目与C端移动应用划分为独立的研究案例或展示章节，并在章节头部添加明确的项目背景、目标群体与设计挑战对比。\"},{\"severity\":\"P2\",\"category\":\"信息层级与留白节奏\",\"visual_observation\":\"长图中部分数据指标（如“下降 54%”、“提升 31%”）虽然有箭头与大字号，但周围包裹了大量高密度的灰色细字说明，导致核心数据成果被周边文本挤压。\",\"suggested_fix\":\"加大关键数据指标卡片周围的留白，简化或二次提炼辅助说明文本，让视觉焦点更快锁定在设计产出与数据效果上。\"},{\"severity\":\"P2\",\"category\":\"微观交互细节呈现\",\"visual_observation\":\"第06-3板块（对话框多轮对话）与06-4板块（快捷查询）中，UI截图中的对话提示词、生成的结构化数据表及二次确认卡片占画面比例较小，文本与控件微观状态细节不易辨识。\",\"suggested_fix\":\"针对关键的AI交互节点（如输入联想、二次确认、结构化卡片推演），增加局部放大框或交互分支状态解构图。\"}],\"interview_questions\":[\"在作品集中同时展示B端供应链AI控制台与C端社交APP时，如何避免因两类项目视觉风格（深色科技感 vs 亮色渐变）和业务场景差异过大导致的叙事断层？在针对具体岗位投递时会做怎样的模块切分？\",\"深色背景模块中部分辅助文字对比度偏低，且界面截图缩小后文字密度较高，在实际 UI 设计规范或大屏展示场景中，你采取了哪些方法确保文本层级和可读性？\",\"在第 06-3 与 06-4 板块展示的 AI 多轮对话与快捷查询卡片中，当用户遇到复杂或模糊语义时，系统的二次确认机制与结构化数据卡片的推演逻辑是怎样设计的？\"],\"confidence\":0.88,\"advisory_only\":true}"
+        }
+      ]
+    },
+    {
+      "rowIndex": 2,
+      "status": "completed",
+      "error": "",
+      "errorMessage": "",
+      "inputJson": "{\"candidate_id\":\"qiaojinjin\",\"page_id\":\"qiaojinjin-p1\",\"page_screenshot\":\"ia_f42536a5-7b61-440e-b1e9-d5e8e395411b\",\"portfolio_context\":\"应聘岗位：UI设计师（AI B端产品）\\n候选人工龄：3年\\n页面目标：展示个人作品集封面与核心项目概览。\"}",
+      "artifacts": [
+        {
+          "artifactId": "92ba424e-153f-48da-a885-44cfd95096cb",
+          "taskId": "",
+          "stepId": "stp_vis001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F23a5ebc2-6a8a-4de0-9160-8b7625739a17%2F23a5ebc2-6a8a-4de0-9160-8b7625739a17-stp_vis001-0%2F92ba424e-153f-48da-a885-44cfd95096cb.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=mLAg9zSbnlAmoh9bmeZgXUVlGOM%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"qiaojinjin\",\"page_id\":\"qiaojinjin-p1\",\"review_dimension\":\"visual_quality\",\"input_readable\":true,\"visual_score\":68,\"strengths\":[{\"aspect\":\"主题表达与类比隐喻\",\"visual_evidence\":\"画面中央采用 3D 拟物风格的蓝文件夹，上方延伸出不同颜色的分类标签（MOBILE UI、DESKTOP UI、H5、DEVICE UI、WEB UI），配合顶部的“PORTFOLIO”大字标题，直观表达作品集分类概念。\"},{\"aspect\":\"视觉焦点与构图\",\"visual_evidence\":\"顶部大字号粗体标题“PORTFOLIO”与居中的文件夹构成立体主视觉，结合文件夹开口处的发光特效与鼠标路径点缀，形成集中的视觉焦点。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"风格一致性\",\"visual_observation\":\"画面整体采用 3D 渲染与矢量图插画风格（蓝色文件夹、发光标签、虚线箭头与矢量鼠标），但右侧拉取“WEB UI”标签的是一只真实摄影材质的人手。\",\"interpretation\":\"写实摄影风格的人手与 3D/矢量风格的主体视觉元素发生质感冲突，破坏了整体视觉语言的一致性与精致度。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"右侧捏住红色“WEB UI”标签的真实皮肤质感与光影的人手。\",\"suggested_fix\":\"将真实手部替换为与文件夹同风格的 3D 渲染手部模型，或移除手部元素改用纯矢量/3D 动线与光效进行引导。\"},{\"severity\":\"P2\",\"category\":\"排版与对齐\",\"visual_observation\":\"右上角“UI DESIGNER”字号偏小且贴近边距；各个文件夹标签内文字（如“MOBILE UI”、“H5”、“WEB UI”）的边距与垂直对齐存在微小偏差。\",\"interpretation\":\"组件内部文字对齐与边距规范未完全统一，右上角次要信息的层级关系不够清晰。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"右上角“UI DESIGNER”文本位置以及各彩色标签内部文字的上下边距。\",\"suggested_fix\":\"统一各个标签内部文字的内边距（Padding）与基线对齐方式，并适当拉开右上角角标文本与页面边缘的距离。\"},{\"severity\":\"P2\",\"category\":\"信息语义与交互指示\",\"visual_observation\":\"文件夹主体下方放置了一个高光胶囊按钮，内容为“SEARCH NOW”。\",\"interpretation\":\"在作品集封面语境下，“SEARCH NOW”的文案与封面浏览的预期行为存在一定语义偏离。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"蓝色文件夹正下方的“SEARCH NOW”胶囊状按钮。\",\"suggested_fix\":\"将文案调整为与作品集展示更契合的表达（如“VIEW WORK”或“EXPLORE”），或将其替换为候选人姓名与作品集年份信息。\"}],\"confidence\":0.9}"
+        },
+        {
+          "artifactId": "6311612d-fd2f-49fd-8efc-cd4331451131",
+          "taskId": "",
+          "stepId": "stp_ux0001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F23a5ebc2-6a8a-4de0-9160-8b7625739a17%2F23a5ebc2-6a8a-4de0-9160-8b7625739a17-stp_ux0001-0%2F6311612d-fd2f-49fd-8efc-cd4331451131.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=vDHNs%2BnHNh2MKARApCVAYd9SeGg%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"qiaojinjin\",\"page_id\":\"qiaojinjin-p1\",\"review_dimension\":\"ux_case_depth\",\"input_readable\":true,\"ux_score\":35,\"strengths\":[{\"aspect\":\"视觉分类隐喻明晰\",\"visual_evidence\":\"蓝色文件夹插图中包含 MOBILE UI、DESKTOP UI、H5、DEVICE UI、WEB UI 等分栏标签。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"案例深度与B端场景适配\",\"visual_observation\":\"页面为作品集视觉封面，仅包含大标题和带有不同UI类型标签的文件夹插图，未展示任何具体的B端界面、交互流程、信息架构或业务推导。\",\"interpretation\":\"缺乏对复杂B端/控制台场景的真实展示与案例推导深度，难以判断其处理B端复杂交互及AI产品特有场景的能力。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"截图中仅有 PORTFOLIO 标题、分类标签（MOBILE UI, DESKTOP UI, H5等）和 SEARCH NOW 按钮，未出现真实系统界面或流程图。\",\"suggested_fix\":\"建议在封面后追加重点B端/AI产品的核心交互流程、信息架构图及业务转化结果，以体现案例深度。\"},{\"severity\":\"P2\",\"category\":\"交互语义与引导明确性\",\"visual_observation\":\"文件夹正面出现 SEARCH NOW 按钮，同时右上角有手部抽取 WEB UI 标签的视觉元素。\",\"interpretation\":\"静态封面中的 SEARCH NOW 按钮交互语义不明（缺乏搜索框或明确的操作上下文），容易对阅读者产生交互预期混淆。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"文件夹正中央显示 SEARCH NOW 胶囊按钮，未配合搜索输入框或交互引导说明。\",\"suggested_fix\":\"若是静态文档，建议将 SEARCH NOW 按钮替换为明确的作品集导览说明或个人核心技能标签；若是在线作品集，需补全搜索框与交互联动提示。\"}],\"confidence\":0.90}"
+        },
+        {
+          "artifactId": "2e28ba93-d771-461f-bdf5-cffb3815c0c9",
+          "taskId": "",
+          "stepId": "stp_sum001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fddf2b4cb-b45b-463d-83f0-aab347b7911c%2F23a5ebc2-6a8a-4de0-9160-8b7625739a17%2F23a5ebc2-6a8a-4de0-9160-8b7625739a17-stp_sum001-0%2F2e28ba93-d771-461f-bdf5-cffb3815c0c9.txt?Expires=1786453573\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=Dssv5KqZb7Di%2FVu19Cf8sh%2B3FTA%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"qiaojinjin\",\"page_id\":\"qiaojinjin-p1\",\"overall_score\":52,\"tier\":\"weak\",\"visual_score\":68,\"ux_score\":35,\"visual_strengths\":[\"画面中央采用 3D 拟物风格的蓝文件夹，上方延伸出不同颜色的分类标签（MOBILE UI、DESKTOP UI、H5、DEVICE UI、WEB UI），配合顶部的“PORTFOLIO”大字标题，直观表达作品集分类概念。\",\"顶部大字号粗体标题“PORTFOLIO”与居中的文件夹构成立体主视觉，结合文件夹开口处的发光特效与鼠标路径点缀，形成集中的视觉焦点。\"],\"ux_strengths\":[\"蓝色文件夹插图中包含 MOBILE UI、DESKTOP UI、H5、DEVICE UI、WEB UI 等分栏标签，视觉分类隐喻明晰。\"],\"issues\":[{\"severity\":\"P1\",\"category\":\"风格一致性\",\"visual_observation\":\"画面整体采用 3D 渲染与矢量图插画风格（蓝色文件夹、发光标签、虚线箭头与矢量鼠标），但右侧拉取“WEB UI”标签的是一只真实摄影材质的人手。\",\"suggested_fix\":\"将真实手部替换为与文件夹同风格的 3D 渲染手部模型，或移除手部元素改用纯矢量/3D 动线与光效进行引导。\"},{\"severity\":\"P1\",\"category\":\"案例深度与B端场景适配\",\"visual_observation\":\"页面为作品集视觉封面，仅包含大标题和带有不同UI类型标签的文件夹插图，未展示任何具体的B端界面、交互流程、信息架构或业务推导。\",\"suggested_fix\":\"建议在封面后追加重点B端/AI产品的核心交互流程、信息架构图及业务转化结果，以体现案例深度。\"},{\"severity\":\"P2\",\"category\":\"排版与对齐\",\"visual_observation\":\"右上角“UI DESIGNER”字号偏小且贴近边距；各个文件夹标签内文字（如“MOBILE UI”、“H5”、“WEB UI”）的边距与垂直对齐存在微小偏差。\",\"suggested_fix\":\"统一各个标签内部文字的内边距（Padding）与基线对齐方式，并适当拉开右上角角标文本与页面边缘的距离。\"},{\"severity\":\"P2\",\"category\":\"信息语义与交互指示\",\"visual_observation\":\"文件夹主体下方放置了一个高光胶囊按钮，内容为“SEARCH NOW”，在作品集封面语境下与浏览预期存在偏离。\",\"suggested_fix\":\"将文案调整为与作品集展示更契合的表达（如“VIEW WORK”或“EXPLORE”），或将其替换为候选人姓名与作品集年份信息。\"},{\"severity\":\"P2\",\"category\":\"交互语义与引导明确性\",\"visual_observation\":\"文件夹正面出现 SEARCH NOW 按钮，同时右上角有手部抽取 WEB UI 标签的视觉元素，静态封面中缺乏搜索框或明确的操作上下文。\",\"suggested_fix\":\"若是静态文档，建议将 SEARCH NOW 按钮替换为明确的作品集导览说明或个人核心技能标签；若是在线作品集，需补全搜索框与交互联动提示。\"}],\"interview_questions\":[\"在封面设计中，右侧采用了真实摄影材质的手部来拉取 3D 矢量风格的标签，导致质感冲突。在实际项目中，你会如何保持多元素视觉风格的一致性？\",\"该页面作为作品集封面展示了多种 UI 分类标签，后续章节中是如何展开介绍具体的复杂 B 端/AI 产品交互流程和业务逻辑推导的？\",\"封面中央放置了“SEARCH NOW”胶囊按钮，在静态与动态演示两种场景下，你对其交互语义与功能预期是如何规划的？\"],\"confidence\":0.9,\"advisory_only\":true}"
+        }
+      ]
+    }
+  ],
+  "nextPageToken": "",
+  "totalCount": 3
+}

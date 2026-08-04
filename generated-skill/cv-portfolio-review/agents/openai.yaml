@@ -1,0 +1,56 @@
+name: cv-portfolio-review-agent
+description: 批量评估设计师作品集视觉质量的 Agent
+version: 1.0.0
+model: gpt-4o
+
+capabilities:
+  - file_operations
+  - command_execution
+  - loomloom_integration
+
+skills:
+  required:
+    - loomloom
+
+workflow:
+  steps:
+    - name: prepare_resumes
+      description: 渲染作品集 PDF 为 PNG 图片
+      command: python3 scripts/prepare_portfolio.py
+
+    - name: upload_assets
+      description: 上传图片资产到 LoomLoom
+      command: python3 scripts/upload_assets.py
+
+    - name: build_input
+      description: 构建 JSONL 输入文件
+      command: python3 scripts/build_input.py
+
+    - name: preflight
+      description: 本地预检输入
+      command: python3 scripts/preflight.py
+
+    - name: submit_run
+      description: 提交云端运行
+      command: loomloom template-spec run
+
+    - name: wait_completion
+      description: 等待运行完成
+      command: loomloom run watch
+
+    - name: retrieve_results
+      description: 取回结果
+      command: loomloom run result-rows
+
+    - name: audit_results
+      description: 本地审计结果
+      command: python3 scripts/audit_results.py
+
+    - name: generate_report
+      description: 生成评估报告
+      command: python3 scripts/render_report.py
+
+error_handling:
+  retry_on_failure: true
+  max_retries: 3
+  fallback: manual_review

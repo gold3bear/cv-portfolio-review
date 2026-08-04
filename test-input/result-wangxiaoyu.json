@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "rowIndex": 0,
+      "status": "completed",
+      "error": "",
+      "errorMessage": "",
+      "inputJson": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p1\",\"page_screenshot\":\"ia_caf3afc5-7742-4a12-b78c-9f46097bdde7\",\"portfolio_context\":\"应聘岗位：UI设计师（AI B端产品）\\n候选人工龄：4年\\n页面目标：展示天域零信任安全平台首页/设计成果概览。\"}",
+      "artifacts": [
+        {
+          "artifactId": "20218fde-1e96-41dc-91f1-eb154f4c0db3",
+          "taskId": "",
+          "stepId": "stp_ux0001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F3dcd0c71-885b-46ad-a8ad-6912679c8539%2F3dcd0c71-885b-46ad-a8ad-6912679c8539-stp_ux0001-0%2F20218fde-1e96-41dc-91f1-eb154f4c0db3.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=UuzDnCybcw7jNTb%2FILIJsfAioDc%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p1\",\"review_dimension\":\"ux_case_depth\",\"input_readable\":true,\"ux_score\":52,\"strengths\":[{\"aspect\":\"封面信息结构与能力标签呈现\",\"visual_evidence\":\"页面中央展现大字号 'Design Portfolio'、候选人姓名贴纸 '王潇玉'，并在四角标注了 'PRODUCT THINKING'、'DATA-DRIVEN DESIGN'、'INTERACTION LOGIC DESIGN'、'REQUIREMENT TRANSLATION' 等设计专业关键词，底部清晰标注了 Email 与 Phone 联系方式。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"案例深度与B端适配\",\"visual_observation\":\"当前页面为作品集封面，仅包含标题、视觉图形、设计能力关键词和个人联系方式，没有任何 B 端产品/零信任安全平台的界面截图、流程节点、组件体系或信息架构。\",\"interpretation\":\"单从该页面无法验证候选人在 B 端复杂业务场景下的交互设计能力、控制台适配逻辑或案例推导深度。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"画面主体仅有 'Design Portfolio' 大字排版与像素风格图形，无任何产品界面或业务流程图。\",\"suggested_fix\":\"建议在封面后迅速切入产品案例架构图，或在封面加入核心 B 端控制台/AI 产品的关键界面缩略图与业务数据转化成果总结。\"},{\"severity\":\"P2\",\"category\":\"文本校验与细节质量\",\"visual_observation\":\"右下角联系电话前缀拼写为 'IPHINE'。\",\"interpretation\":\"'IPHINE' 为拼写错误（应为 'PHONE' 或 'TEL'），体现出细节品控严谨度不足。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"右下角文本 'IPHINE: 17627920609'。\",\"suggested_fix\":\"将 'IPHINE' 修正为 'PHONE'、'MOBILE' 或 'TEL'。\"}],\"confidence\":0.95}"
+        },
+        {
+          "artifactId": "76071b38-190d-4467-84ed-b5b44bd4eb5d",
+          "taskId": "",
+          "stepId": "stp_vis001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F3dcd0c71-885b-46ad-a8ad-6912679c8539%2F3dcd0c71-885b-46ad-a8ad-6912679c8539-stp_vis001-0%2F76071b38-190d-4467-84ed-b5b44bd4eb5d.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=CbubTXlpkIaNdhLcgbVvN56v%2BuY%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p1\",\"review_dimension\":\"visual_quality\",\"input_readable\":true,\"visual_score\":78,\"strengths\":[{\"aspect\":\"视觉风格与主体张力\",\"visual_evidence\":\"深色微粒质感背景配合高饱和蓝色特异字体（Design Portfolio），融合像素化图形与构图网格线，形成了强烈的现代科技风格与视觉中心。\"},{\"aspect\":\"版式层级与意象构建\",\"visual_evidence\":\"中央主标题周围通过虚线网格锚定设计关键词（如 PRODUCT THINKING、DATA-DRIVEN DESIGN 等），将专业概念与视觉排版结合，动线引导明确。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"文字拼写与细节质检\",\"visual_observation\":\"右下角联系方式中的电话前缀拼写为 'IPHINE'。\",\"interpretation\":\"属于拼写错误（Typo），在作品集封面等关键位置会扣减专业严谨度评分。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"右下角文本显示为 'IPHINE: 17627920609'。\",\"suggested_fix\":\"将 'IPHINE' 修正为 'PHONE' 或 'TEL'。\"},{\"severity\":\"P2\",\"category\":\"信息对比度与易读性\",\"visual_observation\":\"顶部最右上角的字符串序列以及主标题周围的英文小字辅助信息灰度极高、对比度较低。\",\"interpretation\":\"虽属次要或装饰性信息，但在部分显示器下识别度受限。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"顶部右上方文字 '4cb1b345c85867601HJ72t...' 及辅助英文短语色彩过暗。\",\"suggested_fix\":\"略微提升次要辅助文字的对比度灰度值，在不破坏主次层级前提下保障可读性。\"}],\"confidence\":0.92}"
+        },
+        {
+          "artifactId": "c75dc8fe-bae7-475a-aa26-9ed4e41b1f43",
+          "taskId": "",
+          "stepId": "stp_sum001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F3dcd0c71-885b-46ad-a8ad-6912679c8539%2F3dcd0c71-885b-46ad-a8ad-6912679c8539-stp_sum001-0%2Fc75dc8fe-bae7-475a-aa26-9ed4e41b1f43.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=HMSxju0dXiIz6D0EIeTwgiXiYKU%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p1\",\"overall_score\":65,\"tier\":\"weak\",\"visual_score\":78,\"ux_score\":52,\"visual_strengths\":[{\"aspect\":\"视觉风格与主体张力\",\"visual_evidence\":\"深色微粒质感背景配合高饱和蓝色特异字体（Design Portfolio），融合像素化图形与构图网格线，形成了强烈的现代科技风格与视觉中心。\"},{\"aspect\":\"版式层级与意象构建\",\"visual_evidence\":\"中央主标题周围通过虚线网格锚定设计关键词（如 PRODUCT THINKING、DATA-DRIVEN DESIGN 等），将专业概念与视觉排版结合，动线引导明确。\"}],\"ux_strengths\":[{\"aspect\":\"封面信息结构与能力标签呈现\",\"visual_evidence\":\"页面中央展现大字号 'Design Portfolio'、候选人姓名贴纸 '王潇玉'，并在四角标注了 'PRODUCT THINKING'、'DATA-DRIVEN DESIGN'、'INTERACTION LOGIC DESIGN'、'REQUIREMENT TRANSLATION' 等设计专业关键词，底部清晰标注了 Email 与 Phone 联系方式。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"文字拼写与细节质检\",\"visual_observation\":\"右下角联系方式中的电话前缀拼写为 'IPHINE'。\",\"suggested_fix\":\"将 'IPHINE' 修正为 'PHONE' 或 'TEL'。\"},{\"severity\":\"P1\",\"category\":\"案例深度与B端适配\",\"visual_observation\":\"当前页面为作品集封面，仅包含标题、视觉图形、设计能力关键词和个人联系方式，没有任何 B 端产品/零信任安全平台的界面截图、流程节点、组件体系或信息架构。\",\"suggested_fix\":\"建议在封面后迅速切入产品案例架构图，或在封面加入核心 B 端控制台/AI 产品的关键界面缩略图与业务数据转化成果总结。\"},{\"severity\":\"P2\",\"category\":\"信息对比度与易读性\",\"visual_observation\":\"顶部最右上角的字符串序列以及主标题周围的英文小字辅助信息灰度极高、对比度较低。\",\"suggested_fix\":\"略微提升次要辅助文字的对比度灰度值，在不破坏主次层级前提下保障可读性。\"}],\"interview_questions\":[\"右下角联系方式中的电话前缀拼写出现了拼写错误（IPHINE），请问在日常设计交付或个人作品集质检中，你通常建立怎样的品控自查流程？\",\"封面中列出了 PRODUCT THINKING 和 DATA-DRIVEN DESIGN 等能力标签，但封面未展示具体的 B 端业务系统界面，能否结合后续项目具体聊聊你是如何落地数据驱动与产品思考的？\"],\"confidence\":0.94,\"advisory_only\":true}"
+        }
+      ]
+    },
+    {
+      "rowIndex": 1,
+      "status": "completed",
+      "error": "",
+      "errorMessage": "",
+      "inputJson": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p2\",\"page_screenshot\":\"ia_a77ab571-254f-44c3-ace2-351f2ec3e95a\",\"portfolio_context\":\"应聘岗位：UI设计师（AI B端产品）\\n候选人工龄：4年\\n页面目标：展示天域零信任安全平台核心模块（IAM/SSO/MFA）设计。\"}",
+      "artifacts": [
+        {
+          "artifactId": "c458e14f-4eb4-4979-9a30-20ab5479676f",
+          "taskId": "",
+          "stepId": "stp_vis001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F40f08048-c67c-4527-b87e-4fd4405e46c6%2F40f08048-c67c-4527-b87e-4fd4405e46c6-stp_vis001-0%2Fc458e14f-4eb4-4979-9a30-20ab5479676f.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=ELCq9VGmmy43GpJ4iMFl%2FgWk9xw%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p2\",\"review_dimension\":\"visual_quality\",\"input_readable\":true,\"visual_score\":85,\"strengths\":[{\"aspect\":\"信息层级与版式布局\",\"visual_evidence\":\"左侧文本区域采用清晰的垂直层级划分，大标题、自我介绍段落、个人信息与工作经历时间轴呈递进排列，左对齐干练，视觉阅读动线从上至下顺畅。\"},{\"aspect\":\"色彩搭配与视觉锚点\",\"visual_evidence\":\"右侧采用高饱和度的红黑渐变人像卡片作为页面主视觉锚点，与左侧深色暗质感背景及姓名中的红色高亮文字形成了呼应与层次对比。\"}],\"issues\":[{\"severity\":\"P2\",\"category\":\"组件一致性与细节处理\",\"visual_observation\":\"右下角二维码采用了纯白方块容器，直接叠加在右侧红黑渐变人像卡片右下角。\",\"interpretation\":\"可能是出于保证二维码扫码识别率的考虑而选用白底，但在卡片整体的圆角与深色暗调视觉语言中略显突兀。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"右下角二维码区域白底方块与右侧大卡片的红黑渐变背景及底部灰色文字风格未完全融合。\",\"suggested_fix\":\"可考虑给二维码白底容器增加轻微圆角与暗阴影，或在不影响扫描率的前提下尝试暗色半透明底框加高对比二维码样式，提高组件融合度。\"},{\"severity\":\"info\",\"category\":\"字体与文本可读性\",\"visual_observation\":\"大标题「您好，我是」采用了描边空心字样式，与实心高亮字「王潇玉」组合展示。\",\"interpretation\":\"设计者旨在通过描边与实心的对比突出姓名主体，但空心描边字在带有噪点暗色背景下的视觉权重和可读性相对较低。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"大标题「您好，我是」的线框描边在暗色深蓝渐变背景下对比度较弱。\",\"suggested_fix\":\"建议稍微增加空心字描边粗细，或补充低不透明度的半透明填充，提升深色背景下的精致感与清晰度。\"}],\"confidence\":0.92}"
+        },
+        {
+          "artifactId": "0e372d1b-f6d1-432c-be98-f6d4d3199a4e",
+          "taskId": "",
+          "stepId": "stp_ux0001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F40f08048-c67c-4527-b87e-4fd4405e46c6%2F40f08048-c67c-4527-b87e-4fd4405e46c6-stp_ux0001-0%2F0e372d1b-f6d1-432c-be98-f6d4d3199a4e.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=dHj5EO4nmoogLjbwaIkB9KJsHuI%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p2\",\"review_dimension\":\"ux_case_depth\",\"input_readable\":true,\"ux_score\":40,\"strengths\":[{\"aspect\":\"履历信息层级结构清晰\",\"visual_evidence\":\"页面左侧依次展示了个人总述、个人信息（电话与邮箱）以及带有时间轴的工作经历（上海安几科技、上海斗象科技），信息层级与排版秩序明确。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"案例深度与B端场景适配\",\"visual_observation\":\"当前截图仅展示个人履历与自我介绍文本，页面中未包含任何B端控制台界面截图、交互流程图、信息架构树或组件复用推导。\",\"interpretation\":\"作为作品集评估页面，本页仅停留在个人概览层面，缺乏实质性的B端交互设计案例深度与业务逻辑推导过程。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"左侧工作经历仅通过文字提到“负责公司主业务线产品『天域零信任』的后台等多端设计”，页面中无任何实际产品界面、流程图或场景推导视觉证据。\",\"suggested_fix\":\"建议在后续页面或本页右侧下半部分增加核心B端案例（如零信任安全平台/IAM/SSO模块）的交互流程、任务路径与控制台关键界面展示。\"},{\"severity\":\"P2\",\"category\":\"信息架构与导航反馈\",\"visual_observation\":\"右上角展示了“体验思考 / 视觉探索 / 设计复盘”三组文本导航，但文本样式统一，未体现高亮或当前页面激活态。\",\"interpretation\":\"作品集导航缺乏清晰的状态反馈，可能影响招聘人员对作品集整体章节架构的理解与阅读定位。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"右上角“体验思考 / 视觉探索 / 设计复盘”三个词组字号与色彩完全一致，无视觉高亮或选中标记。\",\"suggested_fix\":\"为顶部导航添加明确的激活态样式（如高亮色或下划线指示器），提升作品集浏览时的全局导航感。\"}],\"confidence\":0.9}"
+        },
+        {
+          "artifactId": "1c893080-e205-4a12-b818-2357b0f6507a",
+          "taskId": "",
+          "stepId": "stp_sum001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F40f08048-c67c-4527-b87e-4fd4405e46c6%2F40f08048-c67c-4527-b87e-4fd4405e46c6-stp_sum001-0%2F1c893080-e205-4a12-b818-2357b0f6507a.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=Y1knqjvUbG9AHNhf1NU%2FAXUqeJA%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p2\",\"overall_score\":63,\"tier\":\"weak\",\"visual_score\":85,\"ux_score\":40,\"visual_strengths\":[\"信息层级与版式布局：左侧文本区域采用清晰的垂直层级划分，大标题、自我介绍段落、个人信息与工作经历时间轴呈递进排列，左对齐干练，视觉阅读动线从上至下顺畅。\",\"色彩搭配与视觉锚点：右侧采用高饱和度的红黑渐变人像卡片作为页面主视觉锚点，与左侧深色暗质感背景及姓名中的红色高亮文字形成了呼应与层次对比。\"],\"ux_strengths\":[\"履历信息层级结构清晰：页面左侧依次展示了个人总述、个人信息（电话与邮箱）以及带有时间轴的工作经历（上海安几科技、上海斗象科技），信息层级与排版秩序明确。\"],\"issues\":[{\"severity\":\"P1\",\"category\":\"案例深度与B端场景适配\",\"visual_observation\":\"当前截图仅展示个人履历与自我介绍文本，页面中未包含任何B端控制台界面截图、交互流程图、信息架构树或组件复用推导。\",\"suggested_fix\":\"建议在后续页面或本页右侧下半部分增加核心B端案例（如零信任安全平台/IAM/SSO模块）的交互流程、任务路径与控制台关键界面展示。\"},{\"severity\":\"P2\",\"category\":\"组件一致性与细节处理\",\"visual_observation\":\"右下角二维码采用了纯白方块容器，直接叠加在右侧红黑渐变人像卡片右下角。\",\"suggested_fix\":\"可考虑给二维码白底容器增加轻微圆角与暗阴影，或在不影响扫描率的前提下尝试暗色半透明底框加高对比二维码样式，提高组件融合度。\"},{\"severity\":\"P2\",\"category\":\"信息架构与导航反馈\",\"visual_observation\":\"右上角展示了“体验思考 / 视觉探索 / 设计复盘”三组文本导航，但文本样式统一，未体现高亮或当前页面激活态。\",\"suggested_fix\":\"为顶部导航添加明确的激活态样式（如高亮色或下划线指示器），提升作品集浏览时的全局导航感。\"},{\"severity\":\"info\",\"category\":\"字体与文本可读性\",\"visual_observation\":\"大标题「您好，我是」采用了描边空心字样式，与实心高亮字「王潇玉」组合展示。\",\"suggested_fix\":\"建议稍微增加空心字描边粗细，或补充低不透明度的半透明填充，提升深色背景下的精致感与清晰度。\"}],\"interview_questions\":[\"简历中提到你负责了『天域零信任』主业务线的多端设计，但作品集本页未展示具体界面与流程推导。能否详细说明在该项目中你负责的具体核心B端场景、关键任务路径以及主要交互产出？\",\"作品集顶部包含了“体验思考 / 视觉探索 / 设计复盘”导航词组，但目前缺乏激活态视觉反馈，在进行作品集全局导航与信息架构设计时，你是如何考虑用户位置感与交互反馈的？\",\"页面右下角的二维码采用了白底容器覆盖在暗色主视觉卡片上的处理，在平衡功能识别率（如扫码体验）与整体设计语言的一致性上，你有什么优化思路？\"],\"confidence\":0.91,\"advisory_only\":true}"
+        }
+      ]
+    },
+    {
+      "rowIndex": 2,
+      "status": "completed",
+      "error": "",
+      "errorMessage": "",
+      "inputJson": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p3\",\"page_screenshot\":\"ia_74c44429-4197-4447-b463-9cd4c8242196\",\"portfolio_context\":\"应聘岗位：UI设计师（AI B端产品）\\n候选人工龄：4年\\n页面目标：展示漏洞盒子安全众测平台设计。\"}",
+      "artifacts": [
+        {
+          "artifactId": "024dd5c3-3619-4b9f-96bf-984802962bd0",
+          "taskId": "",
+          "stepId": "stp_vis001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F29c871ce-bb1b-4bde-8e5e-8dc7d81a999b%2F29c871ce-bb1b-4bde-8e5e-8dc7d81a999b-stp_vis001-0%2F024dd5c3-3619-4b9f-96bf-984802962bd0.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=Wb1SSxrVYKzpjTuwGh96UriEkFc%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p3\",\"review_dimension\":\"visual_quality\",\"input_readable\":true,\"visual_score\":83,\"strengths\":[{\"aspect\":\"版式与信息层级\",\"visual_evidence\":\"左侧排版层级清晰，依次为大号蓝色主标题『天域零信任安全产品』、小标题（项目背景/核心目标）、段落正文及高亮卡片（白底黑字），信息检索效率高。\"},{\"aspect\":\"组件与对齐\",\"visual_evidence\":\"右侧主体采用笔记本电脑样机展示平台登录与可视化界面，右上方配有『体验思考 / 视觉探索 / 设计复盘』导航组件，整页保持左文右图的对齐结构。\"}],\"issues\":[{\"severity\":\"P2\",\"category\":\"色彩与风格一致性\",\"visual_observation\":\"左侧背景为暗色科技网格纹理，右侧背景为高对比度的黑白岩石拟真材质，左右两侧背景纹理风格差异较大。\",\"interpretation\":\"拟真岩石背景可能旨在传达安全产品的坚固可靠感，但高颜色的明暗对比和复杂纹理容易抢夺样机内 UI 盒子的视觉焦点。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"左侧背景为暗色线性网格，右侧背景为大面积明暗对比强烈的岩石山体图像。\",\"suggested_fix\":\"建议降低右侧岩石背景的对比度或高光细节，或统一两侧背景的视觉语言，增强视效的一致性并突出样机展示区。\"},{\"severity\":\"info\",\"category\":\"留白与对比度\",\"visual_observation\":\"左侧底部有隐约可见的大号『B2B』暗纹水印。\",\"interpretation\":\"作为背景装饰元素，对比度设置极低，不会干扰主文字内容的阅读。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"左下角网格上方叠加有灰黑色大字『B2B』水印。\",\"suggested_fix\":\"可保持现状，或在需要强调产品属性时适当微调水印不透明度。\"}],\"confidence\":0.9}"
+        },
+        {
+          "artifactId": "395ce036-4b6c-4c98-a86a-60cdb5c659e4",
+          "taskId": "",
+          "stepId": "stp_ux0001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F29c871ce-bb1b-4bde-8e5e-8dc7d81a999b%2F29c871ce-bb1b-4bde-8e5e-8dc7d81a999b-stp_ux0001-0%2F395ce036-4b6c-4c98-a86a-60cdb5c659e4.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=fLZFZFYBKEtdH2R7bBhw%2BspYZdE%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p3\",\"review_dimension\":\"ux_case_depth\",\"input_readable\":true,\"ux_score\":68,\"strengths\":[{\"aspect\":\"案例背景与业务目标量化陈述\",\"visual_evidence\":\"左侧‘项目背景’列出了具体量化指标（平均操作步骤比同行多3-4步、投诉量月增20%），并在‘核心目标’卡片中明确提出了‘让员工在安全受控的环境高效访问企业资源，真正做到安全不麻烦’的产品目标\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"interaction_depth\",\"visual_observation\":\"页面右侧主要展示为笔记本 Mockup 内的单帧登录/认证界面，未展现核心控制台、多步骤流程或复杂业务场景。\",\"interpretation\":\"零信任安全产品通常涉及复杂的设备鉴权、策略配置、权限审批及安全监控等控制台交互。仅展示登录/认证页面无法充分证明候选人处理复杂 B 端信息架构与高密度交互逻辑的设计深度。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"右侧 Laptop Mockup 展示的‘天域零信任安全管理平台’登录弹窗（含密码登录、短信登录、扫码登录、LDAP登录）\",\"suggested_fix\":\"补充控制台核心业务页面的信息架构图、关键操作路径流程图及复杂组件的多状态交互说明，展示完整的 B 端业务链路。\"},{\"severity\":\"P2\",\"category\":\"case_narrative\",\"visual_observation\":\"项目背景文本中存在多处文字拼写与脱漏现象，如‘老版本操作挑’、‘核心功平均操作步比同行业多’。\",\"interpretation\":\"文案中存在明确错别字与漏字（‘核心功’缺少‘能’字，‘操作步’缺少‘骤’字，‘操作挑’语义不明），会影响设计案例呈现的严谨度与专业度。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"左侧‘项目背景’段落第1行‘老版本操作挑’及第3行‘核心功平均操作步比同行业多3-4步’\",\"suggested_fix\":\"校验并修正案例描述文本，确保专业术语和语句表达严谨通顺。\"}],\"confidence\":0.9}"
+        },
+        {
+          "artifactId": "8cf2fd08-fda4-4b8d-ae1d-a9dbd5b085e6",
+          "taskId": "",
+          "stepId": "stp_sum001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Fac60e6c0-a6af-460d-bcfe-b33cfda33861%2F29c871ce-bb1b-4bde-8e5e-8dc7d81a999b%2F29c871ce-bb1b-4bde-8e5e-8dc7d81a999b-stp_sum001-0%2F8cf2fd08-fda4-4b8d-ae1d-a9dbd5b085e6.txt?Expires=1786454370\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=mkisjqGxBajp%2B%2FHMtGZpIwuybRk%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"wangxiaoyu\",\"page_id\":\"wangxiaoyu-p3\",\"overall_score\":76,\"tier\":\"weak\",\"visual_score\":83,\"ux_score\":68,\"visual_strengths\":[\"左侧排版层级清晰，依次为大号蓝色主标题『天域零信任安全产品』、小标题（项目背景/核心目标）、段落正文及高亮卡片（白底黑字），信息检索效率高。\",\"右侧主体采用笔记本电脑样机展示平台登录与可视化界面，右上方配有『体验思考 / 视觉探索 / 设计复盘』导航组件，整页保持左文右图的对齐结构。\"],\"ux_strengths\":[\"左侧‘项目背景’列出了具体量化指标（平均操作步骤比同行多3-4步、投诉量月增20%），并在‘核心目标’卡片中明确提出了‘让员工在安全受控的环境高效访问企业资源，真正做到安全不麻烦’的产品目标\"],\"issues\":[{\"severity\":\"P1\",\"category\":\"interaction_depth\",\"visual_observation\":\"页面右侧主要展示为笔记本 Mockup 内的单帧登录/认证界面，未展现核心控制台、多步骤流程或复杂业务场景。\",\"suggested_fix\":\"补充控制台核心业务页面的信息架构图、关键操作路径流程图及复杂组件的多状态交互说明，展示完整的 B 端业务链路。\"},{\"severity\":\"P2\",\"category\":\"色彩与风格一致性\",\"visual_observation\":\"左侧背景为暗色科技网格纹理，右侧背景为高对比度的黑白岩石拟真材质，左右两侧背景纹理风格差异较大。\",\"suggested_fix\":\"建议降低右侧岩石背景的对比度或高光细节，或统一两侧背景的视觉语言，增强视效的一致性并突出样机展示区。\"},{\"severity\":\"P2\",\"category\":\"case_narrative\",\"visual_observation\":\"项目背景文本中存在多处文字拼写与脱漏现象，如‘老版本操作挑’、‘核心功平均操作步比同行业多’。\",\"suggested_fix\":\"校验并修正案例描述文本，确保专业术语和语句表达严谨通顺。\"},{\"severity\":\"info\",\"category\":\"留白与对比度\",\"visual_observation\":\"左侧底部有隐约可见的大号『B2B』暗纹水印。\",\"suggested_fix\":\"可保持现状，或在需要强调产品属性时适当微调水印不透明度。\"}],\"interview_questions\":[\"当前案例右侧仅展示了单帧登录/认证界面，针对零信任安全控制台复杂的策略配置、设备鉴权与权限审批等核心功能，你是如何设计其信息架构与交互链路的？\",\"左侧暗色科技网格与右侧高对比度岩石纹理在视觉风格上差异较大，在保持视觉一致性与突出 UI 样机焦点方面，你有哪些改进思考？\",\"案例背景中提到了‘平均操作步骤比同行多3-4步’等量化指标，请问这些数据是如何获取的？改版后具体的优化效果与验证结果如何？\"],\"confidence\":0.9,\"advisory_only\":true}"
+        }
+      ]
+    }
+  ],
+  "nextPageToken": "",
+  "totalCount": 3
+}

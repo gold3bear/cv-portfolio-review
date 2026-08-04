@@ -1,0 +1,78 @@
+{
+  "rows": [
+    {
+      "rowIndex": 0,
+      "status": "completed",
+      "error": "",
+      "errorMessage": "",
+      "inputJson": "{\"candidate_id\":\"liuyuanbo\",\"page_id\":\"liuyuanbo-p1\",\"page_screenshot\":\"ia_1509db2e-8e9a-4787-a72c-4ce57f779fc4\",\"portfolio_context\":\"应聘岗位：UI设计师（AI B端产品）\\n候选人工龄：10年以上\\n页面目标：展示个人作品集封面与核心项目概览。\"}",
+      "artifacts": [
+        {
+          "artifactId": "82eb19f5-d6ed-4f12-9b70-6ed3e1ffee6b",
+          "taskId": "",
+          "stepId": "stp_ux0001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Faa163baf-0604-457a-ba83-72b6993ee085%2F559fdb29-1883-4881-8cc3-d6ca2c036324%2F559fdb29-1883-4881-8cc3-d6ca2c036324-stp_ux0001-0%2F82eb19f5-d6ed-4f12-9b70-6ed3e1ffee6b.txt?Expires=1786453919\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=th1PJhIJ3IQjGPnVyLIfYFTUoXw%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"liuyuanbo\",\"page_id\":\"liuyuanbo-p1\",\"review_dimension\":\"ux_case_depth\",\"input_readable\":true,\"ux_score\":50,\"strengths\":[{\"aspect\":\"封面排版与基本身份信息表达清晰\",\"visual_evidence\":\"左上角明确标注“UI设计师-刘渊博”，主体区域展示大号“PORTFOLIO UI DESIGN”字样。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"案例深度与B端场景适配\",\"visual_observation\":\"截图中仅有标题文字与背景线条图形，未展示任何B端/AI控制台的页面流程、信息架构、交互逻辑、组件复用或业务案例细节。\",\"interpretation\":\"作为10年以上工龄且应聘AI B端UI设计师岗位的作品集页面，单凭封面无法传递案例深度、复杂系统交互思考与业务转化意识。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"页面中央仅有“PORTFOLIO UI DESIGN”与装饰线条，底部仅有一个小白色胶囊指示条，缺乏项目目录、业务场景或案例导读。\",\"suggested_fix\":\"建议在封面或紧接着的第一屏补充核心项目目录、业务领域标签（如AI控制台、数据可视化、系统架构等）或关键指标摘要，提早建立专业深度预期。\"}],\"confidence\":0.85}"
+        },
+        {
+          "artifactId": "76fca6c6-ec51-494d-a165-a617ebf5c93e",
+          "taskId": "",
+          "stepId": "stp_vis001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Faa163baf-0604-457a-ba83-72b6993ee085%2F559fdb29-1883-4881-8cc3-d6ca2c036324%2F559fdb29-1883-4881-8cc3-d6ca2c036324-stp_vis001-0%2F76fca6c6-ec51-494d-a165-a617ebf5c93e.txt?Expires=1786453919\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=16YsHvfBPP%2FJwtm%2BBEUerL6wWNw%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"liuyuanbo\",\"page_id\":\"liuyuanbo-p1\",\"review_dimension\":\"visual_quality\",\"input_readable\":true,\"visual_score\":75,\"strengths\":[{\"aspect\":\"视觉冲击力与字体风格\",\"visual_evidence\":\"页面中央采用带有几何切割特征的大字号重量感无衬线字体（PORTFOLIO UI DESIGN），建立了明确的视觉焦点和现代科技感风格。\"},{\"aspect\":\"色彩与氛围控制\",\"visual_evidence\":\"背景使用冰蓝至浅紫的淡雅渐变，配合高饱和蓝紫渐变的弧线图形，色彩调性统一且富有空间感。\"}],\"issues\":[{\"severity\":\"P2\",\"category\":\"信息层级与内容冗余\",\"visual_observation\":\"页面中多处重复出现“UI”相关文字：左上角为“UI设计师-刘渊博”，右上角为“UI DESIGN”，中央主标题二次出现“UI DESIGN”。\",\"interpretation\":\"文本信息存在功能性重叠，右上角的文字未能提供补充价值，稍微削弱了画面信息的精炼度。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"左上角“UI设计师-刘渊博”、右上角“UI DESIGN”与中央主标题“UI DESIGN”同时呈现。\",\"suggested_fix\":\"建议移除或替换右上角的“UI DESIGN”，可更替为年份信息（如 2024）、作品集中英文分类或版本号，增强信息的有效密度。\"},{\"severity\":\"P2\",\"category\":\"版式与图形遮挡\",\"visual_observation\":\"一条较宽的蓝紫渐变弧线贯穿中央主标题，直接叠加在“PORTFOLIO”和“UI DESIGN”的字干之上。\",\"interpretation\":\"图形对主标题文字形成直接穿透和遮挡，破坏了部分字形的边缘完整性，对快速阅读造成轻微干扰。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"蓝色渐变线条顺向穿过“PORTFOLIO”与“UI DESIGN”多处字母主体。\",\"suggested_fix\":\"可将弧线图层置于文字下方（底衬层），或在线条与字形交汇处做适度的遮罩/避让处理，以保障文本的清晰可读。\"}],\"confidence\":0.9}"
+        },
+        {
+          "artifactId": "70786d92-cad5-4c06-84dc-0e1266151781",
+          "taskId": "",
+          "stepId": "stp_sum001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Faa163baf-0604-457a-ba83-72b6993ee085%2F559fdb29-1883-4881-8cc3-d6ca2c036324%2F559fdb29-1883-4881-8cc3-d6ca2c036324-stp_sum001-0%2F70786d92-cad5-4c06-84dc-0e1266151781.txt?Expires=1786453919\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=Didxy3nEO%2BNcsccOPJgoo%2FAMtiQ%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"liuyuanbo\",\"page_id\":\"liuyuanbo-p1\",\"overall_score\":62.5,\"tier\":\"weak\",\"visual_score\":75,\"ux_score\":50,\"visual_strengths\":[\"视觉冲击力与字体风格：页面中央采用带有几何切割特征的大字号重量感无衬线字体（PORTFOLIO UI DESIGN），建立了明确的视觉焦点和现代科技感风格。\",\"色彩与氛围控制：背景使用冰蓝至浅紫的淡雅渐变，配合高饱和蓝紫渐变的弧线图形，色彩调性统一且富有空间感。\"],\"ux_strengths\":[\"封面排版与基本身份信息表达清晰：左上角明确标注“UI设计师-刘渊博”，主体区域展示大号“PORTFOLIO UI DESIGN”字样。\"],\"issues\":[{\"severity\":\"P1\",\"category\":\"案例深度与B端场景适配\",\"visual_observation\":\"截图中仅有标题文字与背景线条图形，未展示任何B端/AI控制台的页面流程、信息架构、交互逻辑、组件复用或业务案例细节。\",\"suggested_fix\":\"建议在封面或紧接着的第一屏补充核心项目目录、业务领域标签（如AI控制台、数据可视化、系统架构等）或关键指标摘要，提早建立专业深度预期。\"},{\"severity\":\"P2\",\"category\":\"信息层级与内容冗余\",\"visual_observation\":\"页面中多处重复出现“UI”相关文字：左上角为“UI设计师-刘渊博”，右上角为“UI DESIGN”，中央主标题二次出现“UI DESIGN”。\",\"suggested_fix\":\"建议移除或替换右上角的“UI DESIGN”，可更替为年份信息（如 2024）、作品集中英文分类或版本号，增强信息的有效密度。\"},{\"severity\":\"P2\",\"category\":\"版式与图形遮挡\",\"visual_observation\":\"一条较宽的蓝紫渐变弧线贯穿中央主标题，直接叠加在“PORTFOLIO”和“UI DESIGN”的字干之上。\",\"suggested_fix\":\"可将弧线图层置于文字下方（底衬层），或在线条与字形交汇处做适度的遮罩/避让处理，以保障文本的清晰可读。\"}],\"interview_questions\":[\"作为应聘AI B端UI设计师岗位的作品集，封面目前缺少业务场景与案例深度表达，您计划如何在第一屏补充核心项目目录或架构摘要？\",\"针对主标题中蓝紫渐变弧线对字母字干造成的直接穿透遮挡，在兼顾图形冲击力与视觉可读性时，您通常采用什么处理手法？\",\"页面中左上角、右上角及中央标题多次出现“UI DESIGN”字样，如果需要提纯信息密度，您会考虑补充或替换哪些关键业务信息？\"],\"confidence\":0.88,\"advisory_only\":true}"
+        }
+      ]
+    },
+    {
+      "rowIndex": 1,
+      "status": "completed",
+      "error": "",
+      "errorMessage": "",
+      "inputJson": "{\"candidate_id\":\"liuyuanbo\",\"page_id\":\"liuyuanbo-p2\",\"page_screenshot\":\"ia_1ce40492-aee9-4da3-b11b-4a0e5d2d1908\",\"portfolio_context\":\"应聘岗位：UI设计师（AI B端产品）\\n候选人工龄：10年以上\\n页面目标：展示具体项目案例详情页。\"}",
+      "artifacts": [
+        {
+          "artifactId": "0ff9946e-7b8e-4d65-b3ad-5676edf1b3c4",
+          "taskId": "",
+          "stepId": "stp_vis001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Faa163baf-0604-457a-ba83-72b6993ee085%2F1ab62d8a-d425-4f12-8705-ea6eac9cb227%2F1ab62d8a-d425-4f12-8705-ea6eac9cb227-stp_vis001-0%2F0ff9946e-7b8e-4d65-b3ad-5676edf1b3c4.txt?Expires=1786453919\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=CApufk86H90iuVVM3mpUBTP3RWU%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"liuyuanbo\",\"page_id\":\"liuyuanbo-p2\",\"review_dimension\":\"visual_quality\",\"input_readable\":true,\"visual_score\":68,\"strengths\":[{\"aspect\":\"版式结构与空间划分\",\"visual_evidence\":\"页面采用左右双栏布局，左侧放置个人照片与基本联系方式，右侧按模块承载详细文字信息，构图清晰整洁。\"},{\"aspect\":\"信息层级与标题强化\",\"visual_evidence\":\"右侧各模块标题（「我的优势」、「软件技能」、「毕业院校」）使用蓝色高亮加括号修饰，与黑色正文形成清晰的色彩与层级对比。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"文字排版与细节品质\",\"visual_observation\":\"左侧联系方式中的邮箱后缀显示为“13419540182@163.om”，缺失字母“c”。\",\"interpretation\":\"核心联系信息存在拼写错误，降低了设计的严谨度与专业品质。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"左侧文本“邮箱：13419540182@163.om”\",\"suggested_fix\":\"修正邮箱拼写为正确的“13419540182@163.com”。\"},{\"severity\":\"P2\",\"category\":\"组件与字体规范一致性\",\"visual_observation\":\"右侧「软件技能」模块中的英文软件名称首字母大小写规范不一致，如“illustrator”为小写i，“After effects”中的“effects”为小写，而“Photoshop”、“Mastergo”、“Axure”等均为大写开头。\",\"interpretation\":\"西文排版缺乏统一规范，影响文本的视觉一致性。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"右侧文本“Figma / Mastergo / Photoshop / illustrator / Axure / Visio / After effects”\",\"suggested_fix\":\"规范软件名称的专有名词大小写，统一改为“Illustrator”、“After Effects”。\"},{\"severity\":\"P2\",\"category\":\"背景细节与视觉噪声\",\"visual_observation\":\"页面左下角背景隐约显示超大浅色英文水印“PORTFOLIO DESIGN”，且文字底部被页面边缘裁切。\",\"interpretation\":\"低对比度的背景大字与前景文字产生视觉重叠，且裁切效果显粗糙，增加了不必要的视觉噪音。\",\"interpretation_confidence\":\"medium\",\"visual_evidence\":\"左侧底部“UI设计师-刘渊博”下方的浅蓝色“PORTFOLIO DESIGN”字样\",\"suggested_fix\":\"移除或调整背景水印字样的位置与大小，避免截断和与前景内容产生混淆，保持背景干净。\"}],\"confidence\":0.92}"
+        },
+        {
+          "artifactId": "4079ac17-30b8-495a-979a-cf001b75371a",
+          "taskId": "",
+          "stepId": "stp_ux0001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Faa163baf-0604-457a-ba83-72b6993ee085%2F1ab62d8a-d425-4f12-8705-ea6eac9cb227%2F1ab62d8a-d425-4f12-8705-ea6eac9cb227-stp_ux0001-0%2F4079ac17-30b8-495a-979a-cf001b75371a.txt?Expires=1786453919\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=MXfvFE3xrnvxlTtqMw5A8hskUos%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"liuyuanbo\",\"page_id\":\"liuyuanbo-p2\",\"review_dimension\":\"ux_case_depth\",\"input_readable\":true,\"ux_score\":35,\"strengths\":[{\"aspect\":\"个人履历信息架构分类清晰\",\"visual_evidence\":\"页面右侧通过「我的优势」、「软件技能」、「毕业院校」三个蓝色标题对个人信息进行分块呈现，各板块层次分明，易于扫描阅读。\"}],\"issues\":[{\"severity\":\"P1\",\"category\":\"案例叙事完整度与场景适配\",\"visual_observation\":\"当前页面仅包含文字形式的个人基本信息、软件技能列表与工作总结，未展示任何具体项目界面、交互流程图、信息架构图或B端控制台组件拆解。\",\"interpretation\":\"作为作品集中展示设计能力的关键页面，缺乏具体的案例场景适配和交互深度推演，无法直观评估候选人在复杂B端业务下的逻辑梳理与组件复用能力。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"页面顶部标题为“个人信息”，右侧仅有段落文字与软件名称列表（Figma / Mastergo / Axure等），未出现任何业务界面截图或流程图表。\",\"suggested_fix\":\"建议在个人介绍之后引入具体的B端/政务智慧平台设计案例，补充业务场景分析、用户任务路径、信息架构（IA）推演及关键交互逻辑流程图。\"},{\"severity\":\"P2\",\"category\":\"基础信息准确性\",\"visual_observation\":\"页面左下角联系方式中的邮箱后缀书写为“13419540182@163.om”。\",\"interpretation\":\"邮箱域名拼写存在遗漏（缺失字母“c”），可能影响招聘方后续的沟通联系，也反映出交付物细节校验上的瑕疵。\",\"interpretation_confidence\":\"high\",\"visual_evidence\":\"左下角文案“邮箱：13419540182@163.om”。\",\"suggested_fix\":\"修正邮箱拼写错误为“13419540182@163.com”。\"}],\"confidence\":0.95}"
+        },
+        {
+          "artifactId": "680f5442-f68e-4083-8f59-407a04855359",
+          "taskId": "",
+          "stepId": "stp_sum001",
+          "portName": "output",
+          "mimeType": "text/plain",
+          "accessUrl": "http://shengsuanyun.oss-cn-shanghai.aliyuncs.com/batchjob%2Fartifacts%2Faa163baf-0604-457a-ba83-72b6993ee085%2F1ab62d8a-d425-4f12-8705-ea6eac9cb227%2F1ab62d8a-d425-4f12-8705-ea6eac9cb227-stp_sum001-0%2F680f5442-f68e-4083-8f59-407a04855359.txt?Expires=1786453919\u0026OSSAccessKeyId=LTAI5tFV2cbYFhWZgooeJPpc\u0026Signature=1zwpCajNnk81uDyVaWRVk051QGk%3D\u0026response-content-disposition=inline",
+          "inlineText": "{\"candidate_id\":\"liuyuanbo\",\"page_id\":\"liuyuanbo-p2\",\"overall_score\":52,\"tier\":\"weak\",\"visual_score\":68,\"ux_score\":35,\"visual_strengths\":[\"版式结构与空间划分：页面采用左右双栏布局，左侧放置个人照片与基本联系方式，右侧按模块承载详细文字信息，构图清晰整洁。\",\"信息层级与标题强化：右侧各模块标题（「我的优势」、「软件技能」、「毕业院校」）使用蓝色高亮加括号修饰，与黑色正文形成清晰的色彩与层级对比。\"],\"ux_strengths\":[\"个人履历信息架构分类清晰：页面右侧通过「我的优势」、「软件技能」、「毕业院校」三个蓝色标题对个人信息进行分块呈现，各板块层次分明，易于扫描阅读。\"],\"issues\":[{\"severity\":\"P1\",\"category\":\"文字排版与基础信息准确性\",\"visual_observation\":\"左侧联系方式中的邮箱后缀显示为“13419540182@163.om”，缺失字母“c”。\",\"suggested_fix\":\"修正邮箱拼写为正确的“13419540182@163.com”。\"},{\"severity\":\"P1\",\"category\":\"案例叙事完整度与场景适配\",\"visual_observation\":\"当前页面仅包含文字形式的个人基本信息、软件技能列表与工作总结，未展示任何具体项目界面、交互流程图、信息架构图或B端控制台组件拆解。\",\"suggested_fix\":\"建议在个人介绍之后引入具体的B端/政务智慧平台设计案例，补充业务场景分析、用户任务路径、信息架构（IA）推演及关键交互逻辑流程图。\"},{\"severity\":\"P2\",\"category\":\"组件与字体规范一致性\",\"visual_observation\":\"右侧「软件技能」模块中的英文软件名称首字母大小写规范不一致，如“illustrator”为小写i，“After effects”中的“effects”为小写，而“Photoshop”、“Mastergo”、“Axure”等均为大写开头。\",\"suggested_fix\":\"规范软件名称的专有名词大小写，统一改为“Illustrator”、“After Effects”。\"},{\"severity\":\"P2\",\"category\":\"背景细节与视觉噪声\",\"visual_observation\":\"页面左下角背景隐约显示超大浅色英文水印“PORTFOLIO DESIGN”，且文字底部被页面边缘裁切。\",\"suggested_fix\":\"移除或调整背景水印字样的位置与大小，避免截断和与前景内容产生混淆，保持背景干净。\"}],\"interview_questions\":[\"本页仅展示了个人基本履历与软件技能，缺乏实际业务项目案例，能否具体分享一个您主导的B端项目，说明其业务场景分析、用户路径与交互推演过程？\",\"简历中出现了邮箱后缀拼写错误（.om）及英文软件名称大小写不统一的问题，请问您在日常设计交付与作品整理中，是如何建立质量校验机制的？\"],\"confidence\":0.94,\"advisory_only\":true}"
+        }
+      ]
+    }
+  ],
+  "nextPageToken": "",
+  "totalCount": 2
+}
